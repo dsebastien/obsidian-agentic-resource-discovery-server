@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.3.2](https://github.com/dsebastien/obsidian-agentic-resource-discovery-server/compare/1.3.1...1.3.2) (2026-12-15)
+
+### Fixed
+
+- Lists keep their bullets when you export a note to PDF. The plugin's styles reset some of Obsidian's own styles. Now they apply only to the plugin itself.
+
 ## [1.3.1](https://github.com/dsebastien/obsidian-agentic-resource-discovery-server/compare/1.3.0...1.3.1) (2026-11-17)
 
 ### Bug Fixes
@@ -169,6 +175,7 @@ still needs eyes-on verification in Obsidian (nothing in CI renders it).
 
 * **plugin:** guard against the registry resurrecting after unload ([ccfa366](https://github.com/dsebastien/obsidian-agentic-resource-discovery-server/commit/ccfa366ffb5adf8d194b371ab1ac3f0d79bd3769))
 * **plugin:** skip embedder for empty catalog in SemanticSearchBackend ([3a472e4](https://github.com/dsebastien/obsidian-agentic-resource-discovery-server/commit/3a472e4fbdc3472fbfab8ad55ec7851e15935db5))
+
 
 
 
